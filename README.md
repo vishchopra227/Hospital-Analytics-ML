@@ -15,7 +15,7 @@ Healthcare data can provide valuable insights into hospital distribution, owners
 The project combines data analysis, statistical testing, machine learning, and interactive Power BI visualizations to turn raw hospital data into meaningful insights.
 
 ## 🎯 Project Objectives
-
+ 
 - Understand and analyze hospital information across different states.
 - Clean and prepare raw data for reliable analysis.
 - Explore hospital ratings and distributions by ownership, type, and emergency service availability.
