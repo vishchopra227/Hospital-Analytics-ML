@@ -16,7 +16,7 @@ The project combines data analysis, statistical testing, machine learning, and i
 
 ## 🎯 Project Objectives   
  
-- Understand and analyze hospital information across different states.
+- Understand and analyze hospital information across different states.   
 - Clean and prepare raw data for reliable analysis.
 - Explore hospital ratings and distributions by ownership, type, and emergency service availability.
 - Perform statistical tests to investigate differences in hospital ratings between groups.
