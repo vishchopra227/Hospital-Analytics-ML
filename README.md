@@ -10,7 +10,7 @@ Explore the interactive Power BI dashboard to analyze hospital ratings, hospital
    
 ## 📌 Project Overview      
 
-Healthcare data can provide valuable insights into hospital distribution, ownership, emergency service availability, and overall ratings. This project analyzes hospital information to identify patterns, compare rating distributions, and explore the relationship between hospital characteristics and overall ratings.
+Healthcare data can provide valuable insights into hospital distribution, ownership, emergency service availability, and overall ratings. This project analyzes hospital information to identify patterns, compare rating distributions, and explore the relationship between hospital characteristics and overall ratings. 
 
 The project combines data analysis, statistical testing, machine learning, and interactive Power BI visualizations to turn raw hospital data into meaningful insights.
 
